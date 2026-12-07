@@ -10,7 +10,7 @@ require (
 	github.com/sourcegraph/go-diff v0.11.0
 	github.com/urfave/cli/v3 v3.14.0
 	golang.org/x/sync v0.25.0
-	helm.sh/helm/v4 v4.3.2
+	helm.sh/helm/v4 v4.3.3
 	sigs.k8s.io/yaml v1.6.0
 )
 
