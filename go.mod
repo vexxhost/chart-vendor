@@ -8,7 +8,7 @@ require (
 	github.com/invopop/jsonschema v0.14.0
 	github.com/pb33f/ordered-map/v2 v2.3.2
 	github.com/sourcegraph/go-diff v0.11.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	golang.org/x/sync v0.25.0
 	helm.sh/helm/v4 v4.3.3
 	sigs.k8s.io/yaml v1.6.0
